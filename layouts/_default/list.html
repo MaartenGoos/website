@@ -91,8 +91,10 @@
     </div>
     {{- end }}
   </div>
-  {{- with .Params.externalUrl }}
-  <a class="entry-link" aria-label="link to {{ $page.Title | plainify }}" href="{{ . | safeURL }}" target="_blank" rel="noopener noreferrer"></a>
+  {{- if .Params.externalUrl }}
+  <a class="entry-link" aria-label="link to {{ .Title | plainify }}" href="{{ .Params.externalUrl | safeURL }}" target="_blank" rel="noopener noreferrer"></a>
+  {{- else if .Params.linkTo }}
+  <a class="entry-link" aria-label="link to {{ .Title | plainify }}" href="{{ .Params.linkTo | relURL }}"></a>
   {{- else }}
   <a class="entry-link" aria-label="post link to {{ .Title | plainify }}" href="{{ .Permalink }}"></a>
   {{- end }}
