@@ -2,12 +2,6 @@
 title: "Types in Job Search Effort"
 author:  "Maarten Goos and Emilie Rademakers"
 weight: 4
-cover:
-    image: "/ssrn.jpeg"
-    alt: "SSRN"
-    relative: false
-    hidden: false
-    hiddenInList: false
 ---
 
 ##### Download

@@ -2,12 +2,6 @@
 title: "Technological Progress in Slack Labor Markets"
 author:  "Vincent Delabastita and Maarten Goos"
 weight: 3
-cover:
-    image: "/ssrn.jpeg"
-    alt: "SSRN"
-    relative: false
-    hidden: false
-    hiddenInList: false
 ---
 
 ##### Download

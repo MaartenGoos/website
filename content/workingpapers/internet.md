@@ -2,12 +2,6 @@
 title: "Wiring Equality:<br> The Impact of Internet on Wage Dispersion"
 author:  "Sabrina Genz, Maarten Goos, and Victor Picado"
 weight: 2
-cover:
-    image: "/ssrn.jpeg"
-    alt: "SSRN"
-    relative: false
-    hidden: false
-    hiddenInList: false
 ---
 
 ##### Download
