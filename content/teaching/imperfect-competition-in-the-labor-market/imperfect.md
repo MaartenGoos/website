@@ -2,7 +2,7 @@
 title: "Imperfect competition in labor markets"
 disableAnchoredHeadings: false
 showToc: true
-weight: 2
+weight: 1
 ---
 
 This module discusses imperfectly competitive labor markets.
