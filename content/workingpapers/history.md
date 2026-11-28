@@ -2,8 +2,8 @@
 title: "Technological Progress in Slack Labor Markets"
 author:  "Vincent Delabastita and Maarten Goos"
 weight: 3
+draft: true
 ---
-
 ##### Download
 
 + [Paper](/history.pdf)
@@ -25,5 +25,3 @@ This paper shows that technological progress changes relative wages through its 
 ##### Citation
 
 [SSRN Working Paper](https://ssrn.com/abstract=5380261)
-
-

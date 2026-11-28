@@ -2,8 +2,8 @@
 title: "Types in Job Search Effort"
 author:  "Maarten Goos and Emilie Rademakers"
 weight: 4
+draft: true
 ---
-
 ##### Download
 
 + [Paper](/search.pdf)
@@ -17,14 +17,10 @@ those who benefit the most from them. The reason is that search intensity on onl
 
 ---
 
-##### Figure  
+##### Figure
 
 ![image](/search-figure.png#center)
 
 ##### Citation
 
 [SSRN Working Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5879242)
-
-
-
-

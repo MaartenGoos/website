@@ -1,9 +1,8 @@
 ---
-title: "Wiring Equality:<br> The Impact of Internet on Wage Dispersion"
+title: "Wiring Equality: The Impact of Internet on Wage Dispersion"
 author:  "Sabrina Genz, Maarten Goos, and Victor Picado"
-weight: 2
+weight: 5
 ---
-
 ##### Download
 
 + [Paper](/internet.pdf)
@@ -16,7 +15,7 @@ This paper shows that investment in internet infrastructure compresses lower-tai
 
 ---
 
-##### Figure  
+##### Figure
 
 ![image](/internet-figure.png#center)
 
@@ -25,9 +24,3 @@ This paper shows that investment in internet infrastructure compresses lower-tai
 ##### Citation
 
 [SSRN Working Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5458234)
-
-
-
-
-
-
