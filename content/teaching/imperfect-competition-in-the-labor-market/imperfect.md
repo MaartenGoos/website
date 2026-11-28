@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Imperfect competition in labor markets"
 disableAnchoredHeadings: false
 showToc: true
